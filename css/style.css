@@ -164,8 +164,8 @@ em, .italic { font-style: italic; }
 .page-head h1 { margin-bottom: .35em; }
 .page-head .lede { margin: 0; }
 .page-head__mark {
-  position: absolute; right: var(--gutter); bottom: -0.32em;
-  font-family: var(--font-display); font-style: italic; font-size: clamp(7rem, 20vw, 16rem);
+  position: absolute; right: var(--gutter); bottom: .6rem;
+  font-family: var(--font-display); font-style: italic; font-size: clamp(4rem, 11vw, 9rem);
   line-height: 1; color: transparent; -webkit-text-stroke: 1px var(--sage);
   pointer-events: none; user-select: none; z-index: 0; opacity: .7;
 }
@@ -285,6 +285,11 @@ em, .italic { font-style: italic; }
 .photo-trio figure:nth-child(2) { margin-top: 2.5rem; }
 .photo-trio img { width: 100%; border: 6px solid var(--cream); box-shadow: var(--shadow); }
 @media (max-width: 640px) { .photo-trio { grid-template-columns: 1fr 1fr; } .photo-trio figure:nth-child(2) { margin-top: 1.5rem; } .photo-trio figure:nth-child(3) { grid-column: 1 / -1; } }
+/* Two photos side by side at equal height (portrait 3:4 + landscape 4:3) */
+.photo-pair { display: grid; grid-template-columns: 1fr 1.78fr; gap: var(--gap); align-items: start; }
+.photo-pair figure { margin: 0; }
+.photo-pair img { width: 100%; border: 6px solid var(--cream); box-shadow: var(--shadow); }
+@media (max-width: 640px) { .page-head { padding-bottom: 5.5rem; } }
 
 .outside { display: grid; grid-template-columns: 1fr 1.4fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
 @media (max-width: 860px) { .outside { grid-template-columns: 1fr; } }
